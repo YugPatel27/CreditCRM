@@ -98,5 +98,4 @@ I’m especially interested in:
 Feel free to connect with me on GitHub and explore my projects.
 
 ## License
-
 No license has been added yet. If you plan to share or publish the project, consider adding one.
