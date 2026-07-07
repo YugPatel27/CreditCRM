@@ -99,3 +99,5 @@ Feel free to connect with me on GitHub and explore my projects.
 
 ## License
 No license has been added yet. If you plan to share or publish the project, consider adding one.
+
+<img width="1899" height="944" alt="CreditCRM" src="https://github.com/user-attachments/assets/9cc03db9-52ca-4d65-8228-a5c7ef2faceb" />
